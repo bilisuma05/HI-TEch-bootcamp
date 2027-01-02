@@ -12,7 +12,7 @@ def one_round():
         move()
         turn_left()
 
-while at_goal!=True:
+while not at_goal():
     if wall_in_front():
         one_round()
     else:
